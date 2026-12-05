@@ -1,0 +1,92 @@
+{
+  "packages": {
+    "Edge_Gateway": [
+      {
+        "requires": [
+          "River-Protocol>=3.0,<4",
+          "pulse-metrics>=1.4"
+        ],
+        "requires_python": ">=3.11",
+        "version": "3.1.0"
+      },
+      {
+        "requires": [
+          "river-protocol>=2.6,<3",
+          "harbor-wire[http2]>=1.2,<2",
+          "pulse-metrics>=1.4"
+        ],
+        "requires_python": ">=3.10",
+        "version": "2.4.0"
+      }
+    ],
+    "harbor-wire": [
+      {
+        "provides_extras": [
+          "http2"
+        ],
+        "requires": [
+          "river-protocol>=2.6",
+          "ridge-h2==1.1.0; extra == 'http2'",
+          "linux-epoll-shim>=0.8; sys_platform == 'linux'",
+          "win-eventshim>=0.8; sys_platform == 'win32'"
+        ],
+        "version": "1.4.0"
+      }
+    ],
+    "linux-epoll-shim": [
+      {
+        "version": "0.8.1"
+      }
+    ],
+    "pulse-metrics": [
+      {
+        "version": "1.5.0"
+      },
+      {
+        "version": "1.4.0"
+      }
+    ],
+    "queue-bridge": [
+      {
+        "requires": [
+          "river-protocol>=2.5,<3"
+        ],
+        "requires_python": ">=3.10",
+        "version": "2.2.0"
+      }
+    ],
+    "ridge-h2": [
+      {
+        "version": "1.1.0"
+      }
+    ],
+    "river-protocol": [
+      {
+        "requires_python": ">=3.13",
+        "version": "3.2.0"
+      },
+      {
+        "version": "3.1.0"
+      },
+      {
+        "requires_python": ">=3.13",
+        "version": "2.8.0"
+      },
+      {
+        "version": "2.7.0"
+      },
+      {
+        "version": "2.6.0"
+      },
+      {
+        "version": "2.5.0"
+      }
+    ],
+    "win-eventshim": [
+      {
+        "version": "0.8.3"
+      }
+    ]
+  },
+  "schema_version": 1
+}
